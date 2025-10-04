@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Samruddhi's Blog</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Samruddhi's Interactive Blog</h1>
+    <input type="text" id="searchBar" placeholder="Search posts..." onkeyup="searchPosts()" />
+  </header>
+
+  <main>
+    <div class="carousel-container">
+      <button class="nav-btn prev" onclick="showSlide(currentSlide - 1)">&#10094;</button>
+
+      <div class="carousel" id="carousel">
+        <!-- Post 1 -->
+        <article class="post" data-tags="introduction,html">
+          <h2>My First Blog Post</h2>
+          <p class="meta">👤 Author: Samruddhi | ⏱️ 2 min read | 📅 August 1, 2025</p>
+          <p class="tags">Tags: <span>Introduction</span>, <span>HTML</span></p>
+          <img src="C:\Users\acer\OneDrive\Desktop\UM PROJECT 2\html img.png" alt="Post 1 Image">
+          <p>Welcome to my very first blog post! I'm thrilled to start this journey of sharing knowledge and experiences.
+             HTML was the first language I encountered in web development, and learning how to structure web pages was both exciting and empowering.
+             In this post, I discuss how tags work, the purpose of the <code>&lt;head&gt;</code> and <code>&lt;body&gt;</code> sections, and why semantic HTML matters.</p>
+          
+          <div class="comments">
+            <h3>Comments</h3>
+            <form class="comment-form" onsubmit="addComment(event, 'comments1')">
+              <input type="text" placeholder="Your Name" required />
+              <textarea placeholder="Your Comment" required></textarea>
+              <button type="submit">Submit</button>
+            </form>
+            <div id="comments1" class="comment-list"></div>
+          </div>
+        </article>
+
+        <!-- Post 2 -->
+        <article class="post" data-tags="css,responsive design">
+          <h2>Exploring CSS</h2>
+          <p class="meta">👤 Author: Samruddhi | ⏱️ 3 min read | 📅 August 3, 2025</p>
+          <p class="tags">Tags: <span>CSS</span>, <span>Responsive Design</span></p>
+          <img src="C:\Users\acer\OneDrive\Desktop\UM PROJECT 2\css img.png" alt="Post 2 Image">
+          <p>CSS gave me the creative tools to transform plain HTML into beautifully styled web pages.
+             I learned about box models, flexbox, grids, and media queries. 
+             This post goes over best practices for creating responsive layouts and ensuring cross-browser compatibility.
+             I’ve also included some tips on creating clean UI with minimal effort using utility classes.</p>
+
+          <div class="comments">
+            <h3>Comments</h3>
+            <form class="comment-form" onsubmit="addComment(event, 'comments2')">
+              <input type="text" placeholder="Your Name" required />
+              <textarea placeholder="Your Comment" required></textarea>
+              <button type="submit">Submit</button>
+            </form>
+            <div id="comments2" class="comment-list"></div>
+          </div>
+        </article>
+
+        <!-- Post 3 -->
+        <article class="post" data-tags="javascript,interactivity">
+          <h2>JavaScript Magic</h2>
+          <p class="meta">👤 Author: Samruddhi | ⏱️ 4 min read | 📅 August 5, 2025</p>
+          <p class="tags">Tags: <span>JavaScript</span>, <span>Interactivity</span></p>
+          <img src="C:\Users\acer\OneDrive\Desktop\UM PROJECT 2\js img.png" alt="Post 3 Image">
+          <p>JavaScript took my blog to the next level. In this article, I explain how I added interactivity to my site—from simple click handlers to dynamic content updates.
+             I also introduce functions, DOM manipulation, and event listeners.
+             Stay tuned for my future posts where I plan to introduce APIs and fetch data in real time!</p>
+
+          <div class="comments">
+            <h3>Comments</h3>
+            <form class="comment-form" onsubmit="addComment(event, 'comments3')">
+              <input type="text" placeholder="Your Name" required />
+              <textarea placeholder="Your Comment" required></textarea>
+              <button type="submit">Submit</button>
+            </form>
+            <div id="comments3" class="comment-list"></div>
+          </div>
+        </article>
+      </div>
+
+      <button class="nav-btn next" onclick="showSlide(currentSlide + 1)">&#10095;</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Samruddhi's Blog | Built with 💙 using HTML, CSS, JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
